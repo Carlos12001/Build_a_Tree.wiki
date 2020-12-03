@@ -1,20 +1,26 @@
 # Distribución de Paquetes
-La estructura del proyecto esta basado en el modelo de MVC(model-view-controller), además cuenta con otros paquetes como el data, images, y main. A continuación se explicará cada uno de los paquetes principales.
+La estructuración de los paquetes que se realizó en este proyecto se basó en la división del proyecto en dos lenguajes diferentes, siendo Python y Java los utilizados respectivamente. Por su lado cada uno de los sub paquetes dedicados a cada lenguaje tienen su estructura interna, dividiendose en paquetes para la comunicación interna, interfaz y manejo de infromación. Se tienen también paqutes paquetes como data e images. Se porcederá entonces a mencionar la función de cada uno de estos packetes dentro del proyecto:
 
 * data
 
-El paquete tiene datos JSON como la información que se transmite y la información básicas de las cartas.
+El paquete tiene datos JSON como la información que se transmite entre el cliente y el servidor.
 
 * images
 
 El paquete tiene todas la imágenes que se utilizan el programa.
 
-* javathings
-El paquete solo almacena la clase que se ejecuta para correr el programa.
+* javas
 
-  * connection
+Este paquete contiene todos los sub paquetes relacionados con java.
 
-  * connection
+  * conection
+
+    Este paquete 
+
+
+  * time
+
+  * trees
 
 * python
 
