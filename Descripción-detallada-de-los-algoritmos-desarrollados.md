@@ -1,31 +1,55 @@
 # Distribución de Paquetes
 La estructuración de los paquetes que se realizó en este proyecto se basó en la división del proyecto en dos lenguajes diferentes, siendo Python y Java los utilizados respectivamente. Por su lado cada uno de los sub paquetes dedicados a cada lenguaje tienen su estructura interna, dividiendose en paquetes para la comunicación interna, interfaz y manejo de infromación. Se tienen también paqutes paquetes como data e images. Se porcederá entonces a mencionar la función de cada uno de estos packetes dentro del proyecto:
 
-* data
+1. data
 
 El paquete tiene datos JSON como la información que se transmite entre el cliente y el servidor.
 
-* images
+2. images
 
 El paquete tiene todas la imágenes que se utilizan el programa.
 
-* javas
+3. javas
 
 Este paquete contiene todos los sub paquetes relacionados con java.
 
+
   * conection
 
-    Este paquete 
-
+    Este paquete contiene las clases necesarias para el servidor y el manejo de la info dentro del mismo
 
   * time
 
+    Este paquete contiene las clases para el manejo del tiempo en servidor y enviado al cliente
+
   * trees
 
-* python
+    Este paquete contiene las clases relacionadas a la construcción y manejo apropiado de árboles
 
-En este paquete es donde verdaderamente se encuentra el lógica del programa, ya que aqui por ejemplo se encuentran las listas enlazadas, las conexiones por sockets, el singleton, entre otros.
+4. python
 
+Dentro de este paquete podemos encontrar todos los sub paquetes relacionados con la lógica creada en python para creación del cliente e interfaz gráfica.
+
+  * basicgui
+
+    Este paquete contiene las clases básicas para la creación de la interfaz gráfica para el cliente.
+
+  * connection
+
+    Este paquete contiene las clases necesarias para la lógica de la conexión, creación de un socket cliente.
+
+  * json
+
+    En este paquete se encuentran las clases para el manejo de información transformación entre string-json.
+
+  * screen
+
+    Este paquete contiene algunas imagenes presentadas en la interfaz. 
+
+  * sprites
+
+    Este paquete contiene la lógica necesaria para el manejo y moviento de los sprites del jugador.
+ 
 ![Paquetes](https://user-images.githubusercontent.com/62664256/101081515-c8b6d780-356f-11eb-87d9-4d2a37580cdc.png)
 
 
@@ -39,16 +63,24 @@ En este paquete es donde verdaderamente se encuentra el lógica del programa, ya
 
 A continuación se dará una explicación clases más importantes y métodos del proyecto.
 
+## Clases Server y Build a Tree
+
+Cabe destacar estas clases, ya que son las clases principales del programa que llaman tanto al servidor como al cliente e interfaz
+
 ## CreateConnection
 
-Al iniciar el juego es necesario tener una interfaz que permita al jugador escoger el tipo de conectividad que se desea. Para ello se realiza un menú que permita ingresar el nombre del jugador y escoger el tipo de conectividad que se quiera. 
-
+Esta es la clase donde se crea el servidor, se generan los atributos e hilos necesarios para mantener la conexión y poder escuchar peticiones del cliente y manejarlas debidamente. E l servidor escucha, decodifica, actualiza y responde.
 
 ### Funcionamiento de la clase
 
-* Mover el current de las listas
+* Iniciar la Esucha
+El método iniciarEscuchar()es el que se encarga de correr el hilo que siempre se mantiene a la escucha de nuevas peticiones del cliente.
 
-Los métodos de handlePreCard (), handleNextCard ()
+* Recibir mensaje y comprobaciones
+Acá el hilo creado en el método run, se encarga de manejar la conexión del cliente, recibir el mensaje y pasarlo a un objeto UpdateInfo, también se compueba si es momento de iniciar un reto o si ya este finalizó esto por medio del método ChallengeManager.
+
+* Actualizar info y enviar
+El método run también se encarga de cerrar el mensaje, codificarlo nuevamente en formato de string y enviarle la información respectiva de vuelta al cliente.
 
 ## SceneGame
 Aquí donde se encuentra la lógica para mostrar en pantalla la información del servidor,
