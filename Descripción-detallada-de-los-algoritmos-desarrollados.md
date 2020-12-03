@@ -74,8 +74,20 @@ Realiza la lógica de agregar los puntos al jugador que terminó el árbol o que
 
 ## TimeJava
 
+Para manejar los eventos de tokens y challenges es necesario tener un temporizador que indique cuando comienza un challenge o cuando enviar un token. Es por ello que esta clase maneja el tiempo de los eventos indicándole al Singleton de UpdateInfo que acción debe realizar en el cliente.
 
 ### Funcionamiento de la clase
 
+*  Crea un hilo donde lleva un contador de segundos y uno de minutos.
+
+Para ello se llaman alguno de los siguientes métodos: timeStart(minMax), timeToken(segMax), timeChallenge(segMax). Los cuales son contadores con características diferentes
+
+* Crear un delay que permita simular un segundo.
+
+Se llama al método delaySeg() el cual se encarga de pausar el hilo durante 1000 milisegundos. Esto con el fin de simular un segundo de la vida real.
+
+* Avanzar el contador del segundo después de cada delay y avanzar el contador de minuto cuando los segundos son iguales a 60.
+
+Finalmente, después de ejecutar el segundo punto, el contador creado en el primer punto se incrementa en una unidad 
 
 
