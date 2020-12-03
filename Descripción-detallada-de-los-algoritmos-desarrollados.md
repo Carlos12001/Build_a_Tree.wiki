@@ -20,7 +20,7 @@ El paquete solo almacena la clase que se ejecuta para correr el programa.
 
 En este paquete es donde verdaderamente se encuentra el lógica del programa, ya que aqui por ejemplo se encuentran las listas enlazadas, las conexiones por sockets, el singleton, entre otros.
 
-![Paquetes](https://user-images.githubusercontent.com/62664256/101076925-af129180-3569-11eb-90d9-dbabf8d14f14.png)
+![Paquetes](https://user-images.githubusercontent.com/62664256/101077211-2811e900-356a-11eb-97a1-c247b8b1aea8.png)
 
 
 `Ilustración 3.1: Paquetes del Proyecto`
