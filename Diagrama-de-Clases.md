@@ -1,8 +1,8 @@
 # Descripción
-El diagrama de clases contiene en total 18 diagramas de clases. El diagrama fue realizado en la pagina [Lucidchart](https://www.lucidchart.com).  .
-![DiagramClass](https://user-images.githubusercontent.com/62664256/98298807-32958e80-1f7c-11eb-93f5-929269d4e7e5.png)
+El diagrama de clases contiene en total 31 clases. El diagrama fue realizado en la pagina [Lucidchart](https://www.lucidchart.com).  .
+![Diagrama en blanco - Diagrama de clases](https://user-images.githubusercontent.com/53590021/101067068-b2535080-355c-11eb-803c-2a0546d73b79.png)
 `Ilustración 2.1: Diagrama de Clases`
 
 Para ver con mas detalle el diagrama recomienda descargarlo en el pdf con el siguiente link:
 
-[Proyecto 1 de AED1 - Diagramas de Clase.pdf](https://github.com/Carlos12001/Moster-TECG/files/5497548/Proyecto.1.de.AED1.-.Diagramas.de.Clase.pdf)
+[Diagrama de clases BAT.pdf](https://github.com/Carlos12001/Build_a_Tree/files/5637938/Diagrama.de.clases.BAT.pdf)
