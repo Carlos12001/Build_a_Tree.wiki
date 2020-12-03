@@ -1,9 +1,9 @@
 # Descripción
 
-El diagrama fue realizado en la pagina [Lucidchart](https://www.lucidchart.com).  .
-![DiagramClass](https://user-images.githubusercontent.com/62664256/98298807-32958e80-1f7c-11eb-93f5-929269d4e7e5.png)
-`Ilustración 2.1: Diagrama de Clases`
+El objetivo de este diagrama es mostrar la relación entre el servidor y el cliente. Con el fin de comprender el funcionamiento de la aplicación Build a Tree. 
 
-Para ver con mas detalle el diagrama recomienda descargarlo en el pdf con el siguiente link:
+![Diagrama en blanco - Diagrame de arquitectura](https://user-images.githubusercontent.com/53590021/101085143-a3789800-3574-11eb-8f69-080ee205de0e.png)
 
-[Proyecto 1 de AED1 - Diagramas de Clase.pdf](https://github.com/Carlos12001/Moster-TECG/files/5497548/Proyecto.1.de.AED1.-.Diagramas.de.Clase.pdf)
+`Ilustración 2.2: Diagrama de Arquitectura`
+
+El diagrama fue realizado en la pagina [Lucidchart](https://www.lucidchart.com). 
