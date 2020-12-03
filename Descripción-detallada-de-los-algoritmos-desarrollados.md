@@ -30,7 +30,7 @@ En este paquete es donde verdaderamente se encuentra el lógica del programa, ya
 
 
 
-`Ilustración 3.1: Paquetes del Proyecto`
+`Ilustración 5.1: Paquetes del Proyecto`
 
 
 
