@@ -4,7 +4,7 @@ Yo por mi parte aprendí acerca de la consideración de los otros compañeros, y
 
 # Lecciones Aprendidas por Jose Ignacio Calderón Díaz
 
- 
+Este proyecto me enseño que es importante recordar frecuentemente los demás lenguajes de programación, ya que, tenia tiempo de no practicar en Python y mi cerebro estaba escribiendo algunas cosas como si fuera Java. Para solucionar eso, realice una lectura a códigos personales y repase unos tutoriales para ciertas cosas. Por otra parte, la comunicación es muy importante en un proyecto, al inicio no fuimos tan eficientes con las reuniones pero con la idea que propuso Carlos (Discord) nos permitió tener una comunicación más fluida siempre que lo necesitábamos. 
 
 # Lecciones Aprendidas por Mauro Andrés Navarro Obando
 
