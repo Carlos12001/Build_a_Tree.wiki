@@ -53,5 +53,10 @@ Antes de comenzar es importante recordar aquí sólo llama a los métodos de otr
 
 Los métodos de handlePreCard (), handleNextCard ()
 
+## TimeJava
+
+
+### Funcionamiento de la clase
+
 
 
