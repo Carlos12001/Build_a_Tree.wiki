@@ -74,12 +74,15 @@ Esta es la clase donde se crea el servidor, se generan los atributos e hilos nec
 ### Funcionamiento de la clase
 
 * Iniciar la Esucha
+
 El método iniciarEscuchar()es el que se encarga de correr el hilo que siempre se mantiene a la escucha de nuevas peticiones del cliente.
 
 * Recibir mensaje y comprobaciones
+
 Acá el hilo creado en el método run, se encarga de manejar la conexión del cliente, recibir el mensaje y pasarlo a un objeto UpdateInfo, también se compueba si es momento de iniciar un reto o si ya este finalizó esto por medio del método ChallengeManager.
 
 * Actualizar info y enviar
+
 El método run también se encarga de cerrar el mensaje, codificarlo nuevamente en formato de string y enviarle la información respectiva de vuelta al cliente.
 
 ## SceneGame
