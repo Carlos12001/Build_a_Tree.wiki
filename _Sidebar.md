@@ -2,7 +2,7 @@
 
 1. [Descripción del Problema](https://github.com/Carlos12001/Build_a_Tree/wiki/Descripci%C3%B3n-breve-del-problema)
 
-1. [Diagrama de Clases](https://github.com/Carlos12001/Moster-TECG/wiki/Diagrama-de-Clases)
+1. [Diagrama de Clases](https://github.com/Carlos12001/Build_a_Tree/wiki/Diagrama-de-Clases)
 
 1. [Diagrama de Arquitectura](https://github.com/Carlos12001/Build_a_Tree/wiki/Diagrama-de-Arquitectura)
 
