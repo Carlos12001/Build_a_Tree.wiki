@@ -1,43 +1,55 @@
-# Tipo de estructuras Implementadas
-Las estructuras de datos abstractas implementadas son:
-* Arreglos y Matrices
-* Lista Doblemente Enlazada
-* Lista Circular Doblemente Enlazada
-* Pilas
+# Estrucutras
+Las estructuras de datos abstractas desarrolladas son:
+* Árboles 
+  * BTS
+  * AVL
+  * Splay
+  * B
 
 A continuación se explica como se utilizan dichas estructuras, para el desarrollo del videojuego.
 
 
-## Arreglos y Matrices
+# AbstractTree y TreeNode
 
-### ¿Dónde y por qué? se utilizan
+## ¿Dónde y por qué? se utilizan
+AbstractTree es el árbol que padre de todos los tipos de árboles de clase. Esto se realizó así para tener una mayor comodidad para el server de manejar los árboles. Además, que hay varios métodos que se repiten, por lo cuál se decidió crear una clase abstracta que contenga dichos métodos. También se creo una clase abstracta de los nodos que maneja todos lo árboles que se llama TreeNode.
 
-Los arreglos (este se explicara con más detalle adelante) se utilizaron para almacenar los datos en la pila , y las matrices se utilizan en los datos básicos de la Cartas. 
-Este último es debido a que en el archivo "Cards.json", se almacenan los datos de dicha forma para facilitar su acceso y organización.
-
-![image](https://user-images.githubusercontent.com/62664256/98180645-200d4d80-1ec7-11eb-8ffc-7fe7066c9bd7.png)
+![AbstractTree](https://user-images.githubusercontent.com/62664256/101060089-9fd51900-3554-11eb-914a-a344f2e076f4.png)
 
 `Ilustración 2.1: Matriz de JSON`
-### Descripción de la estructura de datos
+## Descripción del AbstractTree y TreeNode
+Todos lo árboles tienen un atributo "root" de tipo TreeNode, que en cada una de las clases hija este se se le realiza un cast para manejar el tipo de nodo de cada árbol. Además, tienen los atributos, del id del árbol "treeID", "current", "arrayCurrent", estos atributos son necesarios para la comunicación en jackson ya que estos envía el token que el árbol necesita para completarse. Ejemplo si soy TreeB, que no tiene nodos este le setea en el current que no tiene nodos, que mande token para que algún recolecte el nodo y pueda avanzar en el árbol, hasta llegar a los 5 nodos.
 
-El tamaño de la matrices es de 3x10, donde cada espacio de la matrices almacena un objeto "Card". Este objeto tiene los atributos de "category", "code", "costCard" y "image" de cada carta en el juego. Cada fila de la matrices está asociada a la categoría de la carta. En la fila 1 están las cartas "Hencheman", en la fila 2 están las cartas "Secrets" y en la fila 3 están las cartas "Spells".
+.  El TreeNode es una clase muy simple, que contiene el valor almaceno, el nodo de la izquierda y el nodo de la derecha. Todos estos atributos tienen su metodos 
+
+Aquí se encontrará 
 
 
-## Lista Doblemente Enlazada
 
-### ¿Dónde? se utilizan y ¿Por qué? se utilizan
+Los árboles que heredan estos atributos y métodos son:
 
-La lista doblemente enlazada se utiliza para manejar el historial de jugadas de la partida, ya que con la lista doblemente en la enlzada es muy fácil de navegar entre los nodos, además de contar con un principio y fin. 
 
-![image](https://user-images.githubusercontent.com/62664256/98297899-c36b6a80-1f7a-11eb-8792-689cd996fded.png)
+## BTS
+
+![BTS](https://user-images.githubusercontent.com/62664256/101059494-f42bc900-3553-11eb-8ad3-b1974262e1e2.png)
+
+`Ilustración 2.1: Matriz de JSON`
+
+### Descripción del árbol
+.Los métodos desarrollados en la lista son:
+* "insertLast(--param--)": agrega en el último campo un nuevo nodo.
+
+## AVL
+
+
+
+![AVL](https://user-images.githubusercontent.com/62664256/101059555-04dc3f00-3554-11eb-8028-dcea63ba65c5.png)
 
 
 `Ilustración 2.2: HistoryList`
 
-### Descripción de la estructura de datos
-El nombre de la lista es "HistoryList", en ella se almacena  los nodos de la clase "HistoryNode". Estos nodos contiene la información como el tipo de carta que envió el otro jugador ("card", "cardcode") la ronda que se encontraban ("round") por úylimo, la vida y nombre ("senderLife", "reciberLife", "senderName", "reciberName") de ellos dos en ese momento. Además de contar con la referencia a los nodos "previous"y "next". Todos los atributos de "HistoryNode"  tienen sus metodos getters y setters. En la lista es donde se utilizan dichos métodos donde se setean las referencias y características de cada nodo. 
-
-Por su lado la lista tienen los atributos básicos de una lista doblemente enlazada, como un "head" (nodo inicial), "tail" (nodo final), "size" (tamaño de la lista) y "current"(el nodo actual que se encuentra apuntado la lista). Los métodos desarrollados en la lista son:
+### Descripción del árbol
+.Los métodos desarrollados en la lista son:
 
 * "HistoryList()": crea la lista.
 * "isEmpty()": revisa si la lista está vacía.
@@ -47,20 +59,15 @@ Por su lado la lista tienen los atributos básicos de una lista doblemente enlaz
 * "displayHistory(--param--)": mueve el current, aun nodo "previous" o "next".
 
 
-## Lista Circular Doblemente Enlazada
+## B
 
-### ¿Dónde? se utilizan y ¿Por qué? se utilizan
 
-La lista circular doblemente enlazadas se utiliza para manejar la mano de cartas de cada jugador, se hizo con este fin para que cada jugador tenga una gran movilidad para observar todas sus cartas. 
-
-![Captura de pantalla 2020-11-05 145054](https://user-images.githubusercontent.com/62664256/98294997-72597780-1f76-11eb-9f7f-ca61e671dc95.png)
+![B](https://user-images.githubusercontent.com/62664256/101059583-0efe3d80-3554-11eb-80e2-10280dd94f3f.png)
 
 `Ilustración 2.3: HandCardList`
 
-### Descripción de la estructura de datos
-El nombre de la lista es "HandCardList", en ella se almacena  los nodos de la clase "HandCardNode". Estos nodos contiene la información de la carta que tiene el jugador para emplear ("cardN"). Además de contar con la referencias a los nodos "previous" y "next". Todos los atributos de "HistoryCarsNode"  tienen sus metodos getters y setters. En la lista es donde se utilizan dichos métodos donde se setean las referencias y características de cada nodo. 
-
-Por su lado la lista tienen los atributos básicos de una lista circular doblemente enlazada, como un "head" (nodo inicial), "tail" (nodo final), "size" (tamaño de la lista) y "current"(el nodo actual que se encuentra apuntado la lista). Los métodos desarrollados en la lista son:
+### Descripción del árbol
+Los métodos desarrollados en la lista son:
 
 * "HandCardNode()": crea la lista.
 * "isEmpty()": revisa si la lista está vacía.
@@ -74,17 +81,13 @@ Por su lado la lista tienen los atributos básicos de una lista circular dobleme
 * "getHead()": regresa la carta que esta en la cabeza.
 * "getTail()": regresa la carta que esta en la cola.
 
-## Pila
+## Splay
 
-### ¿Dónde? se utilizan y ¿Por qué? se utilizan
-
-La pila se utilizan en el deck de cartas del juego, esto es porque se tienen que acceder a última que almacena dicha pila, con el fin de tener un orden  de las cartas que se tomadas para agregar a la mano de cartas . 
-
-![image](https://user-images.githubusercontent.com/62664256/98296505-a46bd900-1f78-11eb-9048-0536321bdfc4.png)
+![Splay](https://user-images.githubusercontent.com/62664256/101059619-1887a580-3554-11eb-8bad-16522db228d8.png)
 
 `Ilustración 2.4: DeckStack`
 
-### Descripción de la estructura de datos
+### Descripción del árbol
 El nombre de la pila es "DeckStack", la pila está formada por un arreglo de tamaño 16, esto a que la pila no puede crecer más que eso, ya que son las caracteríticas del juego. 
 Por su lado la pila tienen los atributos básicos de una pila que utliza arreglos, como "stackArray" (el array de Cartas), "maxSize" (tamaño de la pila), "top" (posición actual de la pila). Los métodos desarrollados en la lista son:
 
@@ -99,4 +102,4 @@ Por su lado la pila tienen los atributos básicos de una pila que utliza arreglo
 
 # Porqué se crearon dichos métodos
 
-Todos los métodos de las cartas son utilizados para el funcionamiento del juego, a cabe agregar que estas clases solo almacenan cartas y características. Por lo cuál la interacción con la interfaz gráfica se realiza solo mostrando dichas características en los atributos del GameController, con el fin que el usuario las pueda visualizar.
+Todos los métodos de las cartas son utilizados para el funcionamiento del servidor, ... PUEDA AGREGAR NODOS ALOS ARBOLES
