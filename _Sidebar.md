@@ -12,4 +12,3 @@
 
 1. [Lecciones aprendidas](https://github.com/Carlos12001/Moster-TECG/wiki/Lecciones-aprendidas)
 
-1. [Problemas encontrados en forma de bugs](https://github.com/Carlos12001/Moster-TECG/wiki/Problemas-encontrados-en-forma-de-bugs)
