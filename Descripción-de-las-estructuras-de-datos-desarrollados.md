@@ -95,11 +95,8 @@ Los métodos desarrollados en este árbol son:
 
 Los métodos desarrollados en este árbol son:
 
-* "append(--param--)": inserta trata de insertar un nuevo nodo, si es que el nodo es del tipo del árbol.
+* "appendAux(--param--)": inserta el nodo al árbol B.
 
-* "abstract appendAux(--param--)": ejecuta las acciones para insertar el numero de nodo en el arbol.
-
-* "defeaultTree()": reinicia el árbol.
 
 ## Splay
 
@@ -111,8 +108,10 @@ Los métodos desarrollados en este árbol son:
 
 Los métodos desarrollados en este árbol son:
 
-* "append(--param--)": inserta trata de insertar un nuevo nodo, si es que el nodo es del tipo del árbol.
+* "appendAux(--param--)": llama a appendAux2.
 
-* "abstract appendAux(--param--)": ejecuta las acciones para insertar el numero de nodo en el arbol.
+* "appendAux2(--param--)": inserta el nodo al árbol Splay.
 
-* "defeaultTree()": reinicia el árbol.
+* "leftRotate(--param--)": hace el rotamiento de ese nodo hacia la izquierda.
+
+* "rightRotate(--param--)": hace el rotamiento de ese nodo hacia la derecha.
