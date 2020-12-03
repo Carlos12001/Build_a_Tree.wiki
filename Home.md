@@ -9,7 +9,7 @@ Este es un proyecto realizado por:
 
 * Carlos Andrés Mata Calderón
 * Jose Ignacio Calderón Díaz
-* Mauro Andres Navarro Obando 
+* Mauro Andrés Navarro Obando 
 # Contacto
 
 Nuestros correos son:
