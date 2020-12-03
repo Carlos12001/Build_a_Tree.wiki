@@ -25,7 +25,7 @@ Todos lo árboles tienen un atributo "root" de tipo TreeNode, que en cada una de
 El TreeNode es una clase muy simple, que contiene el valor almaceno "token", el nodo de la izquierda "left" y el nodo de la derecha "right". Todos estos atributos tienen su metodos getters y setters.
 
 
-### Métodos Importantes en otras clase:
+### Métodos Importantes heredados:
 
 * "append(--param--)": inserta trata de insertar un nuevo nodo, si es que el nodo es del tipo del árbol.
 
@@ -54,11 +54,8 @@ Ahora se explicará los métodos especiales de los árboles:
 ### Descripción del árbol
 Los métodos desarrollados en este árbol son:
 
-* "append(--param--)": inserta trata de insertar un nuevo nodo, si es que el nodo es del tipo del árbol.
+* "insert(--param--)": inserta el nodo al árbol BTS
 
-* "abstract appendAux(--param--)": ejecuta las acciones para insertar el numero de nodo en el arbol.
-
-* "defeaultTree()": reinicia el árbol.
 
 ## AVL
 
@@ -73,11 +70,18 @@ Los métodos desarrollados en este árbol son:
 
 Los métodos desarrollados en este árbol son:
 
-* "append(--param--)": inserta trata de insertar un nuevo nodo, si es que el nodo es del tipo del árbol.
+* "insert(--param--)": inserta el nodo al árbol AVL
 
-* "abstract appendAux(--param--)": ejecuta las acciones para insertar el numero de nodo en el arbol.
+* "getBalance(--param--)": obtiene el factor de balanceo.
 
-* "defeaultTree()": reinicia el árbol.
+* "balance(--param--)": retorna el nodo balanceado.
+
+* "height(--param--)": retorna la profundidad del nodo.
+
+* "rotateLeft(--param--)": hace el rotamiento de ese nodo hacia la izquierda.
+
+* "rotateRight(--param--)": hace el rotamiento de ese nodo hacia la derecha.
+
 
 
 ## B
