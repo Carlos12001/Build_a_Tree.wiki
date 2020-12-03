@@ -51,13 +51,26 @@ Al iniciar el juego es necesario tener una interfaz que permita al jugador escog
 Los métodos de handlePreCard (), handleNextCard ()
 
 ## SceneGame
-Antes de comenzar es importante recordar aquí sólo llama a los métodos de otras clases, y obtiene la información necesaria para mostrarlo en pantalla. Por lo no confundir las acciones que realizan dichos métodos con las operaciones las estructuras de datos, ya que las operaciones de las estructuras de datos se encuentran en sus respectivas clases.
+Aquí donde se encuentra la lógica para mostrar en pantalla la información del servidor,
+ contiene todos los sprites del juego, además de manejarse todos los eventos de colisiones.
 
 ### Funcionamiento de la clase
 
-* Mover el current de las listas
+* Montajes de SceneGame
+Los métodos de __game_view() y __menu_view(), aquí se encuentra los bucles infinitos que se basa actualización del de los sprites, comprobaciones del estado actual del servidor.
 
-Los métodos de handlePreCard (), handleNextCard ()
+*   Colisiones
+El método de __collision(), aquí revisa cuál Sprite chocan además ejecuta las acciones de cada Sprite dependiendo de la colisión.
+
+*  Tiempo de Challenge
+El metodo de __is_time_challange() revisa si es tiempo del challenge, si es correcto ejecuta acciones necesarias para preparar el challenge.
+
+*  Teclas
+Son los metodos de __key_down y __key_up, se encarga llamar a todos los players y decir que ejecute las acciones necesarias para realizar una acción con esa Tecla.
+
+*  Point
+Realiza la lógica de agregar los puntos al jugador que terminó el árbol o que tiene más nodos en el árbol.
+
 
 ## TimeJava
 
