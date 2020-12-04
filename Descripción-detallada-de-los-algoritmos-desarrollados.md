@@ -86,24 +86,30 @@ Acá el hilo creado en el método run, se encarga de manejar la conexión del cl
 El método run también se encarga de cerrar el mensaje, codificarlo nuevamente en formato de string y enviarle la información respectiva de vuelta al cliente.
 
 ## SceneGame
+
 Aquí donde se encuentra la lógica para mostrar en pantalla la información del servidor,
  contiene todos los sprites del juego, además de manejarse todos los eventos de colisiones.
 
 ### Funcionamiento de la clase
 
 * Montajes de SceneGame
+
 Los métodos de __game_view() y __menu_view(), aquí se encuentra los bucles infinitos que se basa actualización del de los sprites, comprobaciones del estado actual del servidor.
 
 *   Colisiones
+
 El método de __collision(), aquí revisa cuál Sprite chocan además ejecuta las acciones de cada Sprite dependiendo de la colisión.
 
 *  Tiempo de Challenge
+
 El metodo de __is_time_challange() revisa si es tiempo del challenge, si es correcto ejecuta acciones necesarias para preparar el challenge.
 
 *  Teclas
+
 Son los metodos de __key_down y __key_up, se encarga llamar a todos los players y decir que ejecute las acciones necesarias para realizar una acción con esa Tecla.
 
 *  Point
+
 Realiza la lógica de agregar los puntos al jugador que terminó el árbol o que tiene más nodos en el árbol.
 
 
