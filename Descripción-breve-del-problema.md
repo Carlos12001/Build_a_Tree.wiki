@@ -7,9 +7,7 @@ Build a Tree es juego de retos, basado en Super Smash Bros, pero a diferencia de
 
 Los jugadores iniciarán con 0 puntos, cada cierto tiempo se activara un evento de "challenge", en ese momento los jugadores se les asigna un árbol el cual tienen que construir con sus nodos respectivos, cada árbol consta de 5 nodos. 
 
-Los nodos de los árboles caen durante el "challenge" en un tiempo aleatorio. Si un jugador toma los nodos de otro árbol, este pierde el progreso que tiene hasta ahora. El  "challenge" termina cuando se acaba el tiempo o bien cuando un jugador complete su árbol.
-
-Si el challenge termina por el jugador el jugador que tiene más avance en su árbol y gana los puntos de la suma todos de la cantidad de nodos que tiene. Ejemplo: hay dos jugadores y el primero tiene 3 nodos de su árbol y el segundo tiene 4 nodos. El segundo cuando termine el tiempo de "challenge", ganaría un total de 400 puntos. Si dos jugadores empatan, se escoge a uno aleatoriamente, los puntos.
+Los nodos de los árboles caen durante el "challenge" en un tiempo aleatorio. Si un jugador toma los nodos de otro árbol, este pierde el progreso que tiene hasta ahora. El  "challenge" termina cuando un jugador complete su árbol.
 
 Con el fin derrotar a otros jugadores estos pueden, empujarlo para que caigan de la plataforma y sean el único en la plataforma y ganen el juego debido a que es el último en quedar de pie.
 
