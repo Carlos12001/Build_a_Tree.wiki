@@ -85,6 +85,18 @@ Acá el hilo creado en el método run, se encarga de manejar la conexión del cl
 
 El método run también se encarga de cerrar el mensaje, codificarlo nuevamente en formato de string y enviarle la información respectiva de vuelta al cliente.
 
+## SocketClientClass
+
+Para mantener un flujo de comunicación con el servidor, es necesario una clase que escuche y escriba mediante un socket. Es por ello, que se crea esta clase con el fin de manejar toda la logica relacionada con los sockts, json y jackson.
+
+### Funcionamiento de la clase
+
+ Con respecto a la funcionalidad se destacan los siguientes métodos:
+
+* send(): Este método crea un socket al puerto en el cual el servidor esta escuchando. Luego codifica el json mediante codificación utf-8 y lo envía.
+
+* listen(): Mediante el mismo socket creado en el método anterior, lee el jackson y lo decodifica para actualizar la informacion en el juego. 
+
 ## SceneGame
 
 Aquí donde se encuentra la lógica para mostrar en pantalla la información del servidor,
