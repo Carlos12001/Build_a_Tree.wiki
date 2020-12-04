@@ -5,4 +5,4 @@ El diagrama de clases contiene en total 31 clases. El diagrama fue realizado en 
 
 Para ver con mas detalle el diagrama recomienda descargarlo en el pdf con el siguiente link:
 
-[Diagrama de clases BAT.pdf](https://github.com/Carlos12001/Build_a_Tree/files/5637938/Diagrama.de.clases.BAT.pdf)
+[Diagrama de Clases Tree.pdf](https://github.com/Carlos12001/Build_a_Tree/files/5639878/Diagrama.de.Clases.Tree.pdf)
