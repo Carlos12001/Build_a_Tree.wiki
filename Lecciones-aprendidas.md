@@ -8,10 +8,7 @@ Este proyecto me enseño que es importante recordar frecuentemente los demás le
 
 # Lecciones Aprendidas por Mauro Andrés Navarro Obando
 
-
-
-
-
+Este proyecto la verddad ha sido uno de los mayores aprendizajes que he tenido en muchos apsectos en cuanto a programación, ya que al abarcar dos lenguajes, siento que expande mucho el conocimiento la vinculación del código en ambos lenguajes, además de reforzar diversos aspectos como comunicación por Sockets, y el manejo de estructuras como árboles. Realmente siento que uno de los mayores fuertes del proyecto en el cual carecía de concimiento era el controlador de versiones y como manejarlo con un esquipo de varias personas. Fue un preceso ciertamente enriquecedor y que me mostró muchos puntos en los que puedo seguir mejorando.
 
 
 
